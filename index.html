@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europa Exclusive | Destinos de Luxo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcfc;
+            color: #1a1a1a;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tighter uppercase">Europa Exclusive</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#destinos" class="hover:text-gray-500 transition">Destinos</a>
+                <a href="#experiencias" class="hover:text-gray-500 transition">Experiências</a>
+                <a href="#contato" class="hover:text-gray-500 transition">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="h-screen flex items-center justify-center text-center text-white hero-gradient px-6">
+        <div class="max-w-4xl">
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block">Descubra a Sofisticação</span>
+            <h1 class="text-6xl md:text-8xl mb-8 leading-tight">A Essência do Velho Continente</h1>
+            <p class="text-lg md:text-xl font-light max-w-2xl mx-auto leading-relaxed">
+                Curadoria exclusiva dos destinos mais emblemáticos da Europa, onde a história encontra o luxo contemporâneo.
+            </p>
+        </div>
+    </header>
+
+    <!-- Featured Destinations -->
+    <section id="destinos" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-5xl mb-4">Destinos Selecionados</h2>
+            <div class="w-20 h-px bg-gray-400 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- Paris -->
+            <div class="group cursor-pointer card-hover">
+                <div class="overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=800" alt="Paris" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                </div>
+                <h3 class="text-2xl mb-2">Paris, França</h3>
+                <p class="text-gray-500 font-light leading-relaxed">A cidade luz define o conceito de elegância. Entre avenidas icônicas e alta gastronomia, Paris permanece como o epicentro da sofisticação mundial.</p>
+            </div>
+
+            <!-- Santorini -->
+            <div class="group cursor-pointer card-hover">
+                <div class="overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&q=80&w=800" alt="Santorini" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                </div>
+                <h3 class="text-2xl mb-2">Santorini, Grécia</h3>
+                <p class="text-gray-500 font-light leading-relaxed">Onde o azul profundo do Egeu encontra o branco imaculado das vilas suspensas. Um refúgio de serenidade e beleza arquitetônica incomparável.</p>
+            </div>
+
+            <!-- Roma -->
+            <div class="group cursor-pointer card-hover">
+                <div class="overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&q=80&w=800" alt="Roma" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                </div>
+                <h3 class="text-2xl mb-2">Roma, Itália</h3>
+                <p class="text-gray-500 font-light leading-relaxed">Um museu a céu aberto. A capital italiana oferece uma jornada sensorial através de milênios de história, arte e uma cultura vibrante.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="bg-stone-100 py-24 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl md:text-4xl mb-8">Pronto para sua próxima jornada?</h2>
+            <p class="text-gray-600 mb-12 font-light">Permita-nos desenhar uma experiência personalizada para você. Cada detalhe é pensado para superar suas expectativas.</p>
+            <a href="#" class="inline-block border border-black px-12 py-4 text-sm uppercase tracking-widest hover:bg-black hover:text-white transition duration-300">
+                Solicitar Consultoria
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="py-12 px-6 border-t border-gray-100 text-center">
+        <div class="text-sm text-gray-400 uppercase tracking-widest mb-4">Europa Exclusive</div>
+        <p class="text-xs text-gray-400">&copy; 2026 Todos os direitos reservados. Design Minimalista e Profissional.</p>
+    </footer>
+
+</body>
+</html>
